@@ -18,21 +18,21 @@ url = "https://github.com/dprint/dprint/releases/download/0.54.0/dprint-aarch64-
 url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/391792290"
 
 [[tools."github:rwx-cloud/rwx"]]
-version = "3.38.1"
+version = "3.40.0"
 backend = "github:rwx-cloud/rwx"
-specifiers = ["v3.38.1"]
+specifiers = ["v3.40.0"]
 
 [tools."github:rwx-cloud/rwx"."platforms.linux-x64"]
-checksum = "sha256:34eb25bffdbaf2b7e13edbb03569590eefbecda901151f58f584df3a10e7df25"
+checksum = "sha256:bd4d0605203ff2e6532fcbfa5ef32b392e86b39a2fd996ccb3978ee35ed5de42"
 checksum_source = "mise-versions"
-url = "https://github.com/rwx-cloud/rwx/releases/download/v3.38.1/rwx-linux-x86_64"
-url_api = "https://api.github.com/repos/rwx-cloud/rwx/releases/assets/770019569"
+url = "https://github.com/rwx-cloud/rwx/releases/download/v3.40.0/rwx-linux-x86_64"
+url_api = "https://api.github.com/repos/rwx-cloud/rwx/releases/assets/855966165"
 
 [tools."github:rwx-cloud/rwx"."platforms.macos-arm64"]
-checksum = "sha256:a6cbbc8e105f8cb45f0383b707131ac42695d3b5ff389541ba75c0b160d88a30"
+checksum = "sha256:24bcfaba1d4ebeaa530cfbe0c97faff9ba0ff6e4d7169ee3629b6acdec38f3c7"
 checksum_source = "mise-versions"
-url = "https://github.com/rwx-cloud/rwx/releases/download/v3.38.1/rwx-darwin-aarch64"
-url_api = "https://api.github.com/repos/rwx-cloud/rwx/releases/assets/770022064"
+url = "https://github.com/rwx-cloud/rwx/releases/download/v3.40.0/rwx-darwin-aarch64"
+url_api = "https://api.github.com/repos/rwx-cloud/rwx/releases/assets/855968090"
 
 [[tools.node]]
 version = "25.9.0"
