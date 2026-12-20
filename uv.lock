@@ -414,7 +414,7 @@ test = [
 requires-dist = [
     { name = "pycryptodome", specifier = "==3.23.0" },
     { name = "pylitterbot", specifier = "==2025.4.0" },
-    { name = "python-roborock", specifier = "==5.20.1" },
+    { name = "python-roborock", specifier = "==5.37.1" },
     { name = "sentry-sdk", specifier = "==2.60.0" },
     { name = "structlog", specifier = "==26.1.0" },
 ]
@@ -863,7 +863,7 @@ wheels = [
 
 [[package]]
 name = "python-roborock"
-version = "5.20.1"
+version = "5.37.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -876,9 +876,9 @@ dependencies = [
     { name = "pyrate-limiter" },
     { name = "vacuum-map-parser-roborock" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a0/4f/ba5b108319bf13215872e020435db7888689bf7f45cba85e708bc7dc9c5e/python_roborock-5.20.1.tar.gz", hash = "sha256:80b595e81f7a98a08cdc5e7c5685c1234d39bc2d2b2f47bce69988dd10713b9f", size = 158519, upload-time = "2026-06-22T16:45:26.723Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f6/a3/d495d6702220f057032755e0ee3237a6412789673702904d72b4001137dd/python_roborock-5.37.1.tar.gz", hash = "sha256:db6091590cb735a1fd6185bb4d06ad2dcb3c4db0d30a2ce2d6f47bb163ff047a", size = 189057, upload-time = "2026-07-25T01:00:40.956Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/db/64/b4ae519efed76347245803dcabd9e67a5e40bea640635cc86517ae365581/python_roborock-5.20.1-py3-none-any.whl", hash = "sha256:708e1f11c25a1354df959ee8efd4970278a1dd87c9bc36d764f21a53d92ea85d", size = 205204, upload-time = "2026-06-22T16:45:25.344Z" },
+    { url = "https://files.pythonhosted.org/packages/57/d3/91ec6d06315441d3ef3721a809e0046ebd4abcb48dab00c0ea08b0c02511/python_roborock-5.37.1-py3-none-any.whl", hash = "sha256:a3e1e95a5a7ca252e8f1e2f939edda2dba4f626e315c0beec9db06655ad531b4", size = 247099, upload-time = "2026-07-25T01:00:39.08Z" },
 ]
 
 [[package]]
